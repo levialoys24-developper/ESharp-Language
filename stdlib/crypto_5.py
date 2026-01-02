@@ -1,0 +1,1 @@
+def action(): return 'Module crypto_5 active'

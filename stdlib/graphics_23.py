@@ -1,0 +1,1 @@
+def action(): return 'Module graphics_23 active'

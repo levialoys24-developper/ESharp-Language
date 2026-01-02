@@ -1,0 +1,1 @@
+def action(): return 'Module security_69 active'

@@ -1,0 +1,1 @@
+def action(): return 'Module iot_118 active'
